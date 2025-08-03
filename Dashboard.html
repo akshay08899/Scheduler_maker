@@ -1,0 +1,1357 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Table Management System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/fontawesome.min.css" integrity="sha512-lauN4D/0AgFUGvmMR+knQnbOADyD/XuQ8VF18I8Ll0+TLvsujshyxvU+uzogmQbSq6qJd5jnUdYtK8ShxXMlSg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+         <p class="menubar" style="margin: 10px;"><i class="fa-solid fa-bars"></i></p>
+        <div class="sidebar">
+            <!--div class="profile">
+                <img src="assests/profile.png" alt="Profile Image">
+                <p>Admin</p>
+            </div-->
+            <ul class="nav-links">
+                <li onclick="showPage('empty')"></li>
+                <li onclick="showPage('dashboard')">Dashboard</li>
+                <li onclick="showPage('faculty')" class="active">Faculty</li>
+                <li onclick="showPage('classes')">Classes</li>
+                <li onclick="showPage('subject')">Subject</li>
+                <li onclick="showPage('room-number')">Room Number</li>
+                <!--li onclick="showPage('timetable-page')">Time Table</li-->
+                <!--li onclick="showPage('settings-page')">Settings</li-->
+            </ul>
+            <button class="logout-btn">Logout</button>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <!-- DASHBOARD PAGE BEGINS -->
+
+
+
+
+            <div id="dashboard" class="page active">
+                <!--h2>Dashboard</h2>
+                <p>Welcome to the dashboard.</p>
+                <h3>Dashboard</h3-->
+                <!--div class="dashboard-cards">
+                    <div class="card blue">Lorem Ipsum</div>
+                    <div class="card pink">Lorem Ipsum</div>
+                    <div class="card green">Lorem</div>
+                    <div class="card orange"></div>
+                </div-->
+                 <!-- Main Content -->
+        <!-- Main Content -->
+        <!--div class="main-content">
+            <header>
+                <div class="header-left">
+                    <h1>Hello John <span>👋</span></h1>
+                    <p>Welcome To Scheduler Maker</p>
+                </div>
+                <div class="header-right">
+                    <i class="fas fa-plus-circle"></i>
+                    <i class="fas fa-bell"></i>
+                    <i class="fas fa-search"></i>
+                </div>
+            </header-->
+           
+            <div class="header">
+                <div class="welcome-section">
+                    <h2 class="page-title">Welcome To Scheduler Maker</h2>
+                
+                    <p></p>
+                </div>
+                <div class="header-icons">
+                    
+                    <div class="slideshow-container">
+                        <div class="slide fade">
+                            <img src="assests/108hbanner_webGLBajaj-DST2.jpg" alt="Image 1">
+                        </div>
+                        <div class="slide fade">
+                            <img src="assests/109hbanner_naac2024.png" alt="Image 2">
+                        </div>
+                        <div class="slide fade">
+                            <img src="assests/113hbanner_billgates-banner2024.jpg" alt="Image 3">
+                        </div>
+                        <div class="slide fade">
+                            <img src="assests/116hbanner_banner-YogiJee2024-1.jpg" alt="Image 4">
+                        </div>
+                        <div class="slide fade">
+                            <img src="assests/118hbanner_nirf-ranking-web2024-25.jpg" alt="Image 5">
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+            
+            
+            
+        </div>
+        <script src = "Dashboard.js"></script>
+
+
+            <!-- FACULTY PAGE BEGINS>
+            <div id="faculty" class="page" style="width: 75%;" >
+                <h2>FACULTY</h2>
+                <h3>Add a New Record or Update</h3>
+                <div class="faculty-form-table">
+                    <form class="faculty-form" style="width: 100%;">
+                        <label>Faculty Name:</label>
+                        <input type="text" placeholder="John Doe" >
+
+                        <label>Subject Code:</label>
+                        <input type="text" placeholder="Bca-401">
+
+                        <label>F-ID:</label>
+                        <input type="text" placeholder="101">
+
+                        <label>Email:</label>
+                        <input type="email" placeholder="johndoe@gmail.com">
+
+                        <!-- Buttons >
+                        <div class="button-group">
+                            <button type="button" onclick="addFaculty()">Add</button>
+                            <button type="button" onclick="modifyFaculty()">Modify</button>
+                            <button type="button" onclick="deleteFaculty()">Delete</button>
+                        </div>
+
+                        <button type="submit" class="save-btn">Save</button>
+                    </form>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Select</th>
+                                <th>F-Id</th>
+                                <th>Subject Code</th>
+                                <th>Faculty Name</th>
+                                <th>Email</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><input type="checkbox" class="row-select"></td>
+                                <td>102</td>
+                                <td>Bca-401</td>
+                                <td>John Doe</td>
+                                <td>johndoe@gmail.com</td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox" class="row-select"></td>
+                                <td>202</td>
+                                <td>Bca-201</td>
+                                <td>Tony Stark</td>
+                                <td>tonystarkk@gmail.com</td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox" class="row-select"></td>
+                                <td>502</td>
+                                <td>Bca-101</td>
+                                <td>John Smith</td>
+                                <td>johnsmith@gmail.com</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    
+                    <!-- Faculty Table >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>F-Id</th>
+                                <th>Subject Code</th>
+                                <th>Faculty Name</th>
+                                <th>Email</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>102</td>
+                                <td>Bca-401</td>
+                                <td>John Doe</td>
+                                <td>johndoe@gmail.com</td>
+                            </tr>
+                            <tr>
+                                <td>202</td>
+                                <td>Bca-201</td>
+                                <td>Tony Stark</td>
+                                <td>tonystarkk@gmail.com</td>
+                            </tr>
+                            <tr>
+                                <td>502</td>
+                                <td>Bca-101</td>
+                                <td>John Smith</td>
+                                <td>johnsmith@gmail.com</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div-->
+            <!--div id="faculty" class="page" style="width: 75%;">
+                <h2>FACULTY</h2>
+                <h3>Add a New Record or Update</h3>
+                <div class="faculty-form-table">
+                    <!-- Form to Add/Modify/Delete Faculty>
+                    <form action="faculty.php" method="POST" class="faculty-form" style="width: 100%;">
+                        <label>Faculty Name:</label>
+                        <input type="text" name="faculty_name" placeholder="John Doe" required>
+            
+                        <label>Subject Code:</label>
+                        <input type="text" name="subject_code" placeholder="Bca-401" required>
+            
+                        <label>F-ID:</label>
+                        <input type="text" name="faculty_id" placeholder="101" required>
+            
+                        <label>Email:</label>
+                        <input type="email" name="email" placeholder="johndoe@gmail.com" required>
+            
+                        <!-- Buttons for Action >
+                        <div class="button-group">
+                            <button type="submit" name="action" value="add">Add</button>
+                            <button type="submit" name="action" value="modify">Modify</button>
+                            <button type="submit" name="action" value="delete">Delete</button>
+                        </div>
+                    </form>
+            
+                    <!-- Faculty Records Table >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>F-Id</th>
+                                <th>Subject Code</th>
+                                <th>Faculty Name</th>
+                                <th>Email</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <?php
+                          //  PHP to Fetch and Display Faculty Records
+                            include 'faculty.php';
+                            ?>
+                        </tbody>
+                    </table>
+                </div>
+            </div-->
+            
+         
+            
+            <!-- Add Faculty Form -->
+            <div id="faculty" class="page" style="width: 75%;">
+                <h2>FACULTY</h2>
+                <h3>Add a New Record or Update</h3>
+                <div class="faculty-form-table">
+                    <!-- Form to Add/Modify/Delete Faculty -->
+                    <form id="faculty-form" class="faculty-form" style="width: 100%;">
+                        <label>Faculty Name:</label>
+                        <input type="text" name="faculty_name" placeholder="John Doe" required>
+            
+                        <label>Subject Code:</label>
+                        <input type="text" name="subject_code" placeholder="Bca-401" required>
+            
+                        <label>F-ID:</label>
+                        <input type="text" name="faculty_id" placeholder="101" required>
+            
+                        <label>Email:</label>
+                        <input type="email" name="email" placeholder="johndoe@gmail.com" required>
+            
+                        <!-- Buttons for Action -->
+                        <div class="button-group">
+                            <button type="button" id="add-btn">Add</button>
+                            <button type="button" id="modify-btn">Modify</button>
+                            <button type="button" id="delete-btn">Delete</button>
+                        </div>
+                    </form>
+            
+                    <!-- Faculty Records Table -->
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Select</th>
+                                <th>F-Id</th>
+                                <th>Subject Code</th>
+                                <th>Faculty Name</th>
+                                <th>Email</th>
+                            </tr>
+                        </thead>
+                        <tbody id="faculty-table">
+                            <!-- Rows will be dynamically added here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+// Fetch faculty data and update the table
+// Fetch faculty data and update the table
+// Fetch faculty data and update the table
+function fetchFacultyRecords() {
+    $.ajax({
+        url: 'faculty.php',  // Same file for both fetching and submitting data
+        method: 'GET',       // Use GET to fetch records
+        success: function (response) {
+            $('#faculty-table').html(response); // Update table body
+        },
+    });
+}
+
+// Add Faculty
+$('#add-btn').click(function () {
+    const formData = $('#faculty-form').serialize() + '&action=add';
+    $.ajax({
+        url: 'faculty.php',
+        method: 'POST',
+        data: formData,
+        success: function (response) {
+            alert(response); // Show success or failure message
+            fetchFacultyRecords(); // Refresh the table after adding
+        },
+    });
+});
+
+// Modify Faculty
+$('#modify-btn').click(function () {
+    const formData = $('#faculty-form').serialize() + '&action=modify';
+    $.ajax({
+        url: 'faculty.php',
+        method: 'POST',
+        data: formData,
+        success: function (response) {
+            alert(response); // Show success or failure message
+            fetchFacultyRecords(); // Refresh the table after modification
+        },
+    });
+});
+
+// Delete Faculty
+$('#delete-btn').click(function () {
+    const faculty_id = $('input[name="faculty_id"]').val();
+    if (faculty_id) {
+        const formData = { faculty_id, action: 'delete' };
+        $.ajax({
+            url: 'faculty.php',
+            method: 'POST',
+            data: formData,
+            success: function (response) {
+                alert(response); // Show success or failure message
+                fetchFacultyRecords(); // Refresh the table after deletion
+            },
+        });
+    } else {
+        alert('Please select a faculty ID to delete.');
+    }
+});
+
+// Handle row selection and pre-fill form for Modify/Delete
+$(document).on('change', '.row-checkbox', function () {
+    const selectedRow = $(this).closest('tr'); // Get the parent row
+    if (this.checked) {
+        // Pre-fill the form with the row's data
+        $('input[name="faculty_id"]').val(selectedRow.find('.faculty-id').text());
+        $('input[name="subject_code"]').val(selectedRow.find('.subject-code').text());
+        $('input[name="faculty_name"]').val(selectedRow.find('.faculty-name').text());
+        $('input[name="email"]').val(selectedRow.find('.email').text());
+    } else {
+        // Clear the form if unselected
+        $('#faculty-form')[0].reset();
+    }
+});
+
+// Initial fetch of faculty records when page loads
+$(document).ready(function () {
+    fetchFacultyRecords();
+});
+
+
+</script>
+<!--script>
+    // Function to handle row selection and pre-fill form for Modify
+    $(document).on('change', '.row-checkbox', function () {
+        const selectedRow = $(this).closest('tr'); // Get the parent row
+        if (this.checked) {
+            // Pre-fill the form with the row's data
+            $('input[name="faculty_id"]').val(selectedRow.find('.faculty-id').text());
+            $('input[name="subject_code"]').val(selectedRow.find('.subject-code').text());
+            $('input[name="faculty_name"]').val(selectedRow.find('.faculty-name').text());
+            $('input[name="email"]').val(selectedRow.find('.email').text());
+        } else {
+            // Clear the form if unselected
+            $('#faculty-form')[0].reset();
+        }
+    });
+    </script-->
+
+            <!-- CLASSES BEIGN BEGINS -->
+
+            <div id="classes" class="page" style="width: 100vw;">
+                <h2 class="page-title">CLASSES</h2>
+            
+                <div class="classes-form-container">
+                    <!-- Dropdown for Course -->
+                    <div class="dropdown-container" style="width: 100%;">
+                        <select id="course-dropdown" class="dropdown" style="width: auto;" onchange="loadSemesters()">
+                            <option value="">Select Course</option>
+                            <option value="BCA">BCA</option>
+                            <option value="BBA">BBA</option>
+                        </select>
+            
+                        <!-- Dropdown for Semester -->
+                        <select id="semester-dropdown" class="dropdown" style="width: 100%;" onchange="loadSubjects()" disabled>
+                            <option value="">Select Semester</option>
+                        </select>
+                    </div>
+            
+                    <!-- Save Button -->
+                    <button class="save-btn" onclick="saveTimetable()">Save</button>
+                </div>
+            
+                <!-- Timetable Table -->
+                <div style="width: 100vw; padding: 12px; overflow-x: scroll; margin: auto;">
+                    <table id="timetable" class="timetable" style="width: 100%; display: none; border-collapse: collapse;">
+                        <thead>
+                            <tr>
+                                <th>Day</th>
+                                <th>8:55 - 9:55</th>
+                                <th>9:55 - 10:55</th>
+                                <th>10:55 - 11:00</th>
+                                <th>11:00 - 12:00</th>
+                                <th>12:00 - 1:00</th>
+                                <th>1:00 - 1:45</th> <!-- Fixed Lunch -->
+                                <th>1:45 - 2:40</th>
+                                <th>2:40 - 3:35</th>
+                                <th>3:35 - 3:40</th>
+                                <th>3:40 - 4:35</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Timetable rows will be dynamically inserted -->
+                        </tbody>
+                    </table>
+                </div>
+            
+                <!-- Buttons Below Table -->
+                <div style="text-align: center; margin-top: 20px;">
+                    <button class="save-btn" style="background-color: green;" onclick="generateTimetable()">Regenerate Timetable</button>
+                    <button class="save-btn" style="background-color: blue;" onclick="printTimetable()">Print Timetable</button>
+                </div>
+            </div>
+            
+            <script>
+                // Define subjects for each semester
+                const semesterSubjects = {
+                    "BCA": {
+                        "Semester 1": ["Maths", "PPA", "CFOA","POM","BC","PPA(LAB)","CFOA(LAB)"],
+                        "Semester 2": ["Maths", "CP", "OB","DECO","FM","CP(LAB)"],
+                        "Semester 3": ["OOPs", "DSA", "CAAL","BE","EOS","OOPs(LAB)","DS(LAB)"],
+                        "Semester 4": ["CGMA", "OS", "SE","OT","CGMA(LAB)","MATHS"],
+                        "Semester 5": ["DBMS", "JAVA", "CN","NM","DBMS(LAB)","JAVA(LAB)","MP"],
+                        "Semester 6": ["CNS", "E-COMMERCE", "IS","KM","MP"],
+                    },
+                    "BBA": {
+                        "Semester 1": ["FOM", "OB", "ME","AFA","BL","BOE","ES"],
+                        "Semester 2": ["QT", "BC", "HRM","MM","BE","FOC","ASS"],
+                        "Semester 3": ["AM", "TBL", "IE","CRM","MIS","IT"],
+                        "Semester 4": ["CB", "FM", "OM","SDM","RM","ESB","COP(LAB)"],
+                        "Semester 5": ["AA", "AR", "GBA","GE","M1/F1","M2/F2"],
+                        "Semester 6": ["SBM", "OR", "FEC","EIL","M3/F3","M4/F4"],
+                    }
+                };
+            
+                let selectedSubjects = [];
+            
+                function loadSemesters() {
+                    const course = document.getElementById('course-dropdown').value;
+                    const semesterDropdown = document.getElementById('semester-dropdown');
+                    semesterDropdown.innerHTML = '<option value="">Select Semester</option>';
+                    if (course) {
+                        for (let i = 1; i <= 6; i++) {
+                            semesterDropdown.innerHTML += `<option value="Semester ${i}">Semester ${i}</option>`;
+                        }
+                        semesterDropdown.disabled = false;
+                    } else {
+                        semesterDropdown.disabled = true;
+                    }
+                }
+            
+                function loadSubjects() {
+                    const course = document.getElementById('course-dropdown').value;
+                    const semester = document.getElementById('semester-dropdown').value;
+                    if (course && semester && semesterSubjects[course][semester]) {
+                        selectedSubjects = semesterSubjects[course][semester];
+                    }
+                }
+            
+                function saveTimetable() {
+                    const timetable = document.getElementById('timetable');
+                    const tbody = timetable.querySelector('tbody');
+                    tbody.innerHTML = '';
+            
+                    const days = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+                    const timetableData = {};
+            
+                    // Shuffle subjects and assign to timetable slots
+                    days.forEach(day => {
+                        const shuffledSubjects = shuffleArray([...selectedSubjects]);
+                        timetableData[day] = [
+                            shuffledSubjects[0], // 8:55 - 9:55
+                            shuffledSubjects[1], // 9:55 - 10:55
+                            "BREAK",             // 10:55 - 11:00
+                            shuffledSubjects[2], // 11:00 - 12:00
+                            shuffledSubjects[3], // 12:00 - 1:00
+                            "LUNCH",             // Fixed Lunch (1:00 - 1:45)
+                            shuffledSubjects[4], // 1:45 - 2:40
+                            shuffledSubjects[5], // 2:40 - 3:35
+                            "BREAK",             // 3:35 - 3:40
+                            shuffledSubjects[6]  // 3:40 - 4:35
+                        ];
+                    });
+            
+                    // Populate the timetable table
+                    for (const [day, slots] of Object.entries(timetableData)) {
+                        const row = `<tr>
+                            <td>${day}</td>
+                            ${slots.map(slot => `<td>${slot}</td>`).join('')}
+                        </tr>`;
+                        tbody.innerHTML += row;
+                    }
+            
+                    timetable.style.display = 'table';
+                }
+            
+                function shuffleArray(array) {
+                    let shuffledArray = array.slice();
+                    for (let i = shuffledArray.length - 1; i > 0; i--) {
+                        const j = Math.floor(Math.random() * (i + 1));
+                        [shuffledArray[i], shuffledArray[j]] = [shuffledArray[j], shuffledArray[i]];
+                    }
+                    return shuffledArray;
+                }
+            
+                function generateTimetable() {
+                    saveTimetable(); // Regenerate timetable by re-saving it
+                }
+            
+                function printTimetable() {
+                    const timetable = document.getElementById('timetable');
+                    if (timetable.style.display === 'table') {
+                        const printContent = timetable.outerHTML;
+                        const printWindow = window.open('', '', 'width=800,height=600');
+                        printWindow.document.write('<html><head><title>Timetable</title></head><body>');
+                        printWindow.document.write(printContent);
+                        printWindow.document.write('</body></html>');
+                        printWindow.document.close();
+                        printWindow.print();
+                    } else {
+                        alert("Please generate the timetable before printing.");
+                    }
+                }
+                
+            </script>
+            <script>
+                function printTimetable() {
+                    const timetable = document.getElementById('timetable');
+                    if (timetable.style.display === 'table') {
+                        const printContent = `
+                            <html>
+                            <head>
+                                <title>Timetable</title>
+                                <style>
+                                    table {
+                                        width: 100%;
+                                        border-collapse: collapse;
+                                        margin: auto;
+                                        font-family: Arial, sans-serif;
+                                    }
+                                    th, td {
+                                        border: 1px solid black;
+                                        padding: 8px;
+                                        text-align: center;
+                                    }
+                                    th {
+                                        background-color: #f2f2f2;
+                                    }
+                                    td.break, td.lunch {
+                                        background-color: #e8e8e8;
+                                    }
+                                </style>
+                            </head>
+                            <body>
+                                <h2 style="text-align: center;">Generated Timetable</h2>
+                                ${timetable.outerHTML}
+                            </body>
+                            </html>
+                        `;
+            
+                        const printWindow = window.open('', '', 'width=800,height=600');
+                        printWindow.document.write(printContent);
+                        printWindow.document.close();
+                        printWindow.focus();
+                        printWindow.print();
+                        printWindow.close();
+                    } else {
+                        alert("Please generate the timetable before printing.");
+                    }
+                }
+            </script>
+            
+
+            <!--SUBJECT PAGE BEGINS-->
+            <div id="subject" class="page" style="display: none;width: 100%;">
+                <!-- Grey Background Header -->
+                <div class="subject-header" style="background-color: rgb(218, 214, 214); padding: 2px; width: 100%;">
+                  <h1>SUBJECTS<h1>
+                </div>  
+
+                <!-- Dropdown Section -->
+                <div class="subject-dropdowns" style="width: 100%;background-color: white; margin-top: 10px;">
+                    <div>
+                        <label for="course-select" >Select Course:</label>
+                        <select id="course-select" style="width: 100%;">
+                            <option>BCA</option>
+                            <option>BBA</option>
+                            <option>BTECH</option>
+                            <option>MBA</option>
+                            <option>PGDM</option>
+                        </select>
+                    </div>
+            
+                    <div>
+                        <label for="semester-select">Select Semester:</label>
+                        <select id="semester-select" style="width: 100%;">
+                            <option>Semester 1</option>
+                            <option>Semester 2</option>
+                            <option>Semester 3</option>
+                            <option>Semester 4</option>
+                            <option>Semester 5</option>
+                            <option>Semester 6</option>
+                        </select>
+                    </div>
+                </div>
+            
+                <!-- Table Section -->
+                <div class="subject-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Course Code</th>
+                                <th>Course Name</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Bca-501</td><td>DBMS</td></tr>
+                            <tr><td>Bca-502</td><td>Java</td></tr>
+                            <tr><td>Bca-503</td><td>CN</td></tr>
+                            <tr><td>Bca-504</td><td>NM</td></tr>
+                            <tr><td>Bca-505</td><td>DBMS (Practical)</td></tr>
+                            <tr><td>Bca-506</td><td>Java (Practical)</td></tr>
+                            <tr><td>Bca-507</td><td>Viva Voice on Summer Training</td></tr>
+                            <tr><td>Bca-508</td><td>MP</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            
+                <!-- Save Button -->
+                <div class="subject-save-btn">
+                    <!--button>Save</button-->
+                </div>
+            </div>
+            
+            
+
+            <!-- ROOM NUMBER PAGE BEGINS >
+            <div id="room-number" class="page" style="width:79%;">
+          <div class="page-header" style="width: 100%;">
+            <h3>Room Number</h3>
+          </div>
+          
+          <div class="dropdowns" style="width: 100%;">
+            <label for="roomNumber">Room Number:</label>
+            <input type="text" id="roomNumber" name="roomNumber" placeholder="Enter Room Number" style="width: 100%;">
+          
+            <label for="className">Class Name:</label>
+            <select id="className" name="className">
+              <option>Select Class</option>
+              <option>Class 1</option>
+              <option>Class 2</option>
+              <option>Class 3</option>
+              <!-- Add more class options as needed >
+            </select>
+          
+            <label for="coordinatorName">Coordinator Name:</label>
+            <select id="coordinatorName" name="coordinatorName">
+              <option>Select Coordinator</option>
+              <option>John Doe</option>
+              <option>Jane Smith</option>
+              <option>Mark Johnson</option>
+              <!-- Add more coordinator options as needed >
+            </select>
+          </div>
+          
+          <div class="table-container">
+            <table>
+              
+                <thead>
+                    <tr>
+                        <th>Room Number</th>
+                        <th>Class Name</th>
+                        <th>Coordinator Name</th>
+                        <th>Select</th> <!-- Checkbox column >
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>Class 1</td>
+                        <td>John Doe</td>
+                        <td><input type="checkbox" class="select-row"></td>
+                    </tr>
+                    <tr>
+                        <td>102</td>
+                        <td>Class 2</td>
+                        <td>Jane Smith</td>
+                        <td><input type="checkbox" class="select-row"></td>
+                    </tr>
+                    <tr>
+                        <td>103</td>
+                        <td>Class 3</td>
+                        <td>Mark Johnson</td>
+                        <td><input type="checkbox" class="select-row"></td>
+                    </tr>
+                </tbody>
+                
+            </table>
+          </div>
+          
+          
+          <div class="action-buttons">
+            <button class="add-btn">Add</button>
+            <button class="update-btn">Update</button>
+            <button class="delete-btn">Delete</button>
+          </div>
+          
+          <button class="save-btn">Save</button>
+          
+          
+            </div-->
+            <!-- ROOM NUMBER PAGE BEGINS -->
+<!--div id="room-number" class="page" style="width:79%;">
+    <div class="page-header" style="width: 100%;">
+        <h3>Room Number</h3>
+    </div>
+    
+    <div class="dropdowns" style="width: 100%;">
+        <label for="roomNumber">Room Number:</label>
+        <input type="text" id="roomNumber" name="roomNumber" placeholder="Enter Room Number" style="width: 100%;">
+
+        <label for="className">Class Name:</label>
+        <select id="className" name="className">
+            <option>Select Class</option>
+            <option>Class 1</option>
+            <option>Class 2</option>
+            <option>Class 3</option>
+            <!-- Add more class options as needed -->
+        <!--/select>
+
+        <label for="coordinatorName">Coordinator Name:</label>
+        <select id="coordinatorName" name="coordinatorName">
+            <option>Select Coordinator</option>
+            <option>John Doe</option>
+            <option>Jane Smith</option>
+            <option>Mark Johnson</option>
+            <!-- Add more coordinator options as needed -->
+        <!--/select>
+    </div>
+    
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Room Number</th>
+                    <th>Class Name</th>
+                    <th>Coordinator Name</th>
+                    <th>Select</th> <!-- Checkbox column -->
+                <!--/tr>
+            </thead>
+            <tbody>
+                <!-- Dummy data for table rows -->
+                <!--tr>
+                    <td>101</td>
+                    <td>Class 1</td>
+                    <td>John Doe</td>
+                    <td><input type="checkbox" class="select-row"></td>
+                </tr>
+                <tr>
+                    <td>102</td>
+                    <td>Class 2</td>
+                    <td>Jane Smith</td>
+                    <td><input type="checkbox" class="select-row"></td>
+                </tr>
+                <tr>
+                    <td>103</td>
+                    <td>Class 3</td>
+                    <td>Mark Johnson</td>
+                    <td><input type="checkbox" class="select-row"></td>
+                </tr>
+                <!-- Additional rows as needed -->
+            <!--/tbody>
+        </table>
+    </div>
+    
+    <div class="action-buttons">
+        <button class="add-btn" onclick="addRoom()">Add</button>
+        <button class="update-btn" onclick="updateRoom()">Update</button>
+        <button class="delete-btn" onclick="deleteRoom()">Delete</button>
+    </div>
+    
+    <button class="save-btn" onclick="saveRooms()">Save</button>
+</div-->
+
+
+    <style>
+        /* Basic styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f4f4f4;
+        }
+
+        .action-buttons button {
+            margin-right: 10px;
+        }
+    </style>
+
+
+    <div id="room-number" class="page" style="width:79%;">
+        <div class="page-header" style="width: 100%;">
+            <h3>Room Number</h3>
+        </div>
+
+        <!-- Form for adding/updating room -->
+        <div class="dropdowns" style="width: 100%;">
+            <form id="roomForm">
+                <input type="hidden" id="roomId" name="id"> <!-- Hidden field for ID -->
+                <label for="roomNumber">Room Number:</label>
+                <input type="text" id="roomNumber" name="roomNumber" placeholder="Enter Room Number" style="width: 100%;" required>
+
+                <label for="className">Class Name:</label>
+                <select id="className" name="className" required>
+                    <option value="">Select Class</option>
+                    <option>BCA-1A</option>
+                    <option>BCA-1B</option>
+                    <option>BCA-1C</option>
+                    <option>BCA-1D</option>
+                    <option>BCA-3A</option>
+                    <option>BCA-3B</option>
+                    <option>BCA-3C</option>
+                    <option>BCA-3D</option>
+                </select>
+
+                <label for="coordinatorName">Coordinator Name:</label>
+                <select id="coordinatorName" name="coordinatorName" required>
+                    <option value="">Select Coordinator</option>
+                    <option>Kirti Chaudhary</option>
+                    <option>Prabhat Jha</option>
+                    <option>Suresh Kumar</option>
+                    <option>Papita Chaudhary</option>
+                    <option>Sumit Kumar</option>
+                    <option>Nidhi Tiwari</option>
+                    <option>Prakhar Porwal</option>
+                    <option>Shalu Porwal</option>
+
+                </select>
+
+                <div class="action-buttons">
+                    <button type="button" onclick="addOrUpdateRoom()">Save</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Table for displaying room data -->
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Room Number</th>
+                        <th>Class Name</th>
+                        <th>Coordinator Name</th>
+                        <th>Select</th> <!-- Checkbox column -->
+                    </tr>
+                </thead>
+                <tbody id="roomTableBody">
+                    <!-- Rows will be dynamically inserted here -->
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Action buttons for bulk operations -->
+        <div class="action-buttons">
+            <button onclick="deleteSelectedRooms()">Delete Selected</button>
+        </div>
+    </div>
+
+    <script>
+        // Function to fetch room data
+        function loadRooms() {
+            fetch('rooms.php')
+                .then(response => response.json())
+                .then(data => {
+                    const tbody = document.getElementById('roomTableBody');
+                    tbody.innerHTML = ''; // Clear the table body
+                    data.forEach(row => {
+                        const tr = document.createElement('tr');
+                        tr.innerHTML = `
+                            <td>${row.room_number}</td>
+                            <td>${row.class_name}</td>
+                            <td>${row.coordinator_name}</td>
+                            <td>
+                                <input type="checkbox" class="select-row" data-id="${row.id}">
+                                <button onclick="editRoom(${row.id}, '${row.room_number}', '${row.class_name}', '${row.coordinator_name}')">Edit</button>
+                            </td>
+                        `;
+                        tbody.appendChild(tr);
+                    });
+                });
+        }
+
+        // Function to add or update a room
+        function addOrUpdateRoom() {
+            const id = document.getElementById('roomId').value;
+            const roomNumber = document.getElementById('roomNumber').value;
+            const className = document.getElementById('className').value;
+            const coordinatorName = document.getElementById('coordinatorName').value;
+
+            const action = id ? 'update' : 'add';
+            const body = `action=${action}&id=${id}&roomNumber=${roomNumber}&className=${className}&coordinatorName=${coordinatorName}`;
+
+            fetch('rooms.php', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: body
+            })
+            .then(response => response.text())
+            .then(data => {
+                alert(data);
+                loadRooms(); // Reload the table
+                document.getElementById('roomForm').reset(); // Reset the form
+            });
+        }
+
+        // Function to edit a room (populate form with existing data)
+        function editRoom(id, roomNumber, className, coordinatorName) {
+            document.getElementById('roomId').value = id;
+            document.getElementById('roomNumber').value = roomNumber;
+            document.getElementById('className').value = className;
+            document.getElementById('coordinatorName').value = coordinatorName;
+        }
+
+        // Function to delete selected rooms
+        function deleteSelectedRooms() {
+            const selected = document.querySelectorAll('.select-row:checked');
+            const ids = Array.from(selected).map(checkbox => checkbox.dataset.id);
+
+            if (ids.length === 0) {
+                alert('No rooms selected for deletion.');
+                return;
+            }
+
+            fetch('rooms.php', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: `action=delete&ids=${JSON.stringify(ids)}`
+            })
+            .then(response => response.text())
+            .then(data => {
+                alert(data);
+                loadRooms(); // Reload the table
+            });
+        }
+
+        // Load rooms on page load
+        document.addEventListener('DOMContentLoaded', loadRooms);
+    </script>
+
+
+           
+      <!--TIME TABLE PAGE BEGINS-->
+    <!-- TIME TABLE PAGE BEGINS -->
+<!--div id="timetable-page" class="page">
+    <div class="header">
+        <h3>G.L. Bajaj Institute of Management</h3>
+        <p>Department of BCA</p>
+        <p>Time Table</p>
+        <p>Odd Semester | 2024-2025 | BCA 3A | Room No: 8002</p>
+    </div-->
+
+    <!-- Timetable Table -->
+     <!--div style="width: 100vw; padding: 12px; scroll-behavior: auto; overflow-x: scroll; margin: auto;">
+    <table class="timetable" style="width: 100%; ">
+        <thead>
+            <tr>
+                <th>Day</th>
+                <th>8:55 - 9:55</th>
+                <th>9:55 - 10:55</th>
+                <th>10:55 - 11:00</th> <!-- Short Break 
+                <th>11:00 - 12:00</th>
+                <th>12:00 - 1:00</th>
+                <th>1:00 - 1:45</th> <!-- Lunch Break 
+                <th>1:45 - 2:40</th>
+                <th>2:40 - 3:35</th>
+                <th>3:35 - 3:40</th>
+                <th>3:40 - 4:35</th> <!-- Break 
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Monday</td>
+                <td>NM (MBS)</td>
+                <td>CN (PC)</td>
+                <td rowspan="6" class="break">BREAK</td>
+                <td>DBMS Lab (SKG)</td>
+                <td>Java (SKS)</td>
+                <td rowspan="6" class="lunch">LUNCH</td>
+                <td>Java (SKS)</td>
+                
+                <td>MP</td>
+                <td rowspan="6" class="break">Break</td>
+                <td>Sports</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>NM (MBS)</td>
+                <td>CN (PC)</td>
+                <td>LIB</td>
+                <td>CN (PC)</td>
+                <td>Java (SKS)</td>
+                <td>MP</td>
+                <td>DBMS (SKG)</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>DBMS (SKG)</td>
+                <td>NM (MBS)</td>
+                <td>PDP</td>
+                <td>DBMS Lab (SKG)</td>
+                <td>MP</td>
+                <td>NM (MBS)</td>
+                <td>CN (PC)</td>
+            </tr>
+            <tr>
+                <td>Thursday</td>
+                <td>Java Lab (SKS)</td>
+                <td>CN (PC)</td>
+                <td>NM (MBS)</td>
+                <td>DBMS (SKG)</td>
+                <td>MP</td>
+                <td>Java (SKS)</td>
+                <td>Club</td>
+            </tr>
+            <tr>
+                <td>Friday</td>
+                <td>DBMS (SKG)</td>
+                <td>Java (SKS)</td>
+                <td>LIB</td>
+                <td>CN (PC)</td>
+                <td>MP</td>
+                <td>Sports</td>
+                <td>DBMS (SKG)</td>
+            </tr>
+            <tr>
+                <td>Saturday</td>
+                <td>DBMS (SKG)</td>
+                <td>Java Lab (SKS)</td>
+                <td>CN (PC)</td>
+                <td>NM (MBS)</td>
+                <td>MP</td>
+                <td>Java (SKS)</td>
+                <td>Club</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+    <!-- Button Container >
+    <div class="button-container">
+        <button class="print-btn">Print</button>
+        <button class="generate-btn">Generate Time Table</button>
+    </div>
+</div-->
+<style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            text-align: center;
+            padding: 8px;
+        }
+        .break, .lunch {
+            background-color: lightgray;
+            font-weight: bold;
+        }
+    </style>
+
+    <div id="timetable-page" class="page">
+        <div class="header">
+            <h3>G.L. Bajaj Institute of Management</h3>
+            <p>Department of BCA</p>
+            <p>Time Table</p>
+            <p>Odd Semester | 2024-2025 | BCA 3A | Room No: 8002</p>
+        </div>
+
+        <!-- Timetable Table -->
+        <div style="width: 100%; overflow-x: auto; margin: auto;">
+            <table class="timetable" style="width: 100%;">
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>8:55 - 9:55</th>
+                        <th>9:55 - 10:55</th>
+                        <th>11:00 - 12:00</th>
+                        <th>12:00 - 1:00</th>
+                        <th>1:45 - 2:40</th>
+                        <th>2:40 - 3:35</th>
+                        <th>3:40 - 4:35</th>
+                    </tr>
+                </thead>
+                <tbody id="timetable-body">
+                    <!-- Dynamic rows will be inserted here -->
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Button Container -->
+        <div class="button-container">
+            <button class="print-btn" onclick="window.print()">Print</button>
+            <button class="generate-btn">Generate Time Table</button>
+        </div>
+    </div>
+
+    <!-- JavaScript to Fetch Timetable -->
+    <script>
+        document.querySelector('.generate-btn').addEventListener('click', () => {
+            fetch('generate_timetable.php') // Call the PHP backend
+                .then(response => response.json()) // Parse JSON response
+                .then(data => {
+                    const timetableBody = document.querySelector('#timetable-body');
+                    timetableBody.innerHTML = ''; // Clear existing rows
+
+                    // Loop through the data to create table rows
+                    Object.keys(data).forEach(day => {
+                        const row = document.createElement('tr');
+
+                        // Add the day column
+                        const dayCell = document.createElement('td');
+                        dayCell.textContent = day;
+                        row.appendChild(dayCell);
+
+                        // Add subject columns
+                        data[day].forEach(subject => {
+                            const cell = document.createElement('td');
+                            cell.textContent = subject;
+                            row.appendChild(cell);
+                        });
+
+                        timetableBody.appendChild(row);
+                    });
+                })
+                .catch(error => console.error('Error generating timetable:', error));
+        });
+    </script>
+
+
+   
+<!--SETTINGS PAGE BEGINS-->
+            
+   
+    <!--div id="settings-page" class="page" style="width: 100vw;">
+        <h2 style="width: 100vw;">Settings</h2>
+        <label for="lectureDuration" style="width: 100vw;">Set Lecture Duration:</label>
+        <select id="lectureDuration" style="width: 100vw;">
+            <option value="1 hour">1 hour</option>
+            <option value="2 hours">2 hours</option>
+            <option value="3 hours">3 hours</option>
+        </select>
+
+        <label for="breakAfter" style="width: 100vw;">In Between Lecture Break Duration after every 2 lectures:</label>
+        <select id="breakAfter" style="width: 100vw;">
+            <option value="5 min">5 min</option>
+            <option value="10 min">10 min</option>
+            <option value="15 min">15 min</option>
+        </select>
+
+        <label for="breakDuration" style="width: 100vw;">Break Duration:</label>
+        <select id="breakDuration" style="width: 100vw;">
+            <option value="15 min">15 min</option>
+            <option value="30 min">30 min</option>
+            <option value="45 min">45 min</option>
+        </select>
+        
+        <button id="saveSettings" style="width: 100vw;">Save</button>
+        
+        
+    </div>
+</div>
+</div-->
+
+<!--SCRIPTS BEGINS-->
+    
+<!--script>
+    // Function to show only the selected page and hide others
+    function showPage(pageId) {
+        // Hide all pages
+        document.querySelectorAll('.page').forEach(page => {
+            page.style.display = 'none'; // Hide every page initially
+        });
+
+        // Show the selected page
+        const targetPage = document.getElementById(pageId);
+        if (targetPage) {
+            targetPage.style.display = 'block'; // Display the target page
+        }
+
+        // Remove active class from all sidebar links and add to the selected one
+        document.querySelectorAll('.nav-links li').forEach(link => link.classList.remove('active'));
+        if (event.currentTarget) {
+            event.currentTarget.classList.add('active');
+        }
+    }
+
+    // Sidebar navigation event listeners
+    document.querySelectorAll(".sidebar-link").forEach(link => {
+        link.addEventListener("click", function () {
+            const pageId = this.getAttribute("data-page"); // Get the page ID
+            showPage(pageId); // Show the respective page
+        });
+    });
+
+    // Function to handle logout
+    function logout() {
+        window.location.href = "signup.html"; // Redirect to signup or home page
+    }
+
+    // Initial load - Hide all pages except the first/default one
+    document.addEventListener("DOMContentLoaded", function() {
+        showPage("defaultPageId"); // Replace "defaultPageId" with the ID of your initial landing page
+    });
+    // Get all sidebar links and page sections
+const sidebarLinks = document.querySelectorAll(".sidebar-link");
+const pages = document.querySelectorAll(".page");
+
+// Function to show only the selected page
+function showPage(pageId) {
+    pages.forEach(page => {
+        page.style.display = (page.id === pageId) ? "block" : "none";
+    });
+}
+
+// Add event listeners to sidebar links
+sidebarLinks.forEach(link => {
+    link.addEventListener("click", function () {
+        const pageId = this.getAttribute("data-page");
+        showPage(pageId);
+    });
+});
+
+</script-->
+<!--script>
+    // Function to show only the selected page and hide others
+    function showPage(pageId) {
+        // Hide all pages
+        document.querySelectorAll('.page').forEach(page => {
+            page.style.display = 'none'; // Hide every page initially
+        });
+
+        // Show the selected page
+        const targetPage = document.getElementById(pageId);
+        if (targetPage) {
+            targetPage.style.display = 'block'; // Display the target page
+        }
+
+        // Remove active class from all sidebar links
+        document.querySelectorAll('.nav-links li').forEach(link => {
+            link.classList.remove('active');
+        });
+
+        // Add active class to the clicked link
+        const clickedLink = document.querySelector(.nav-links li[onclick="showPage('${pageId}')"]);
+        if (clickedLink) {
+            clickedLink.classList.add('active');
+        }
+    }
+
+    // Add event listeners to sidebar links
+    document.querySelectorAll('.nav-links li').forEach(link => {
+        link.addEventListener('click', (event) => {
+            event.stopPropagation(); // Prevent event bubbling
+        });
+    });
+
+    // Function to handle logout
+    document.querySelector('.logout-btn').addEventListener('click', function () {
+        window.location.href = "signup.html"; // Redirect to signup or home page
+    });
+</script-->
+<script src="script.js"></script>
+<script>
+const sidebar = document.querySelector('.sidebar'); 
+const menu = document.querySelector('.menubar');   
+const navlink = document.querySelector('.nav-links');
+let show = false; 
+const mediaQuery = window.matchMedia("(min-width: 770px)");
+
+function handleMediaChange(event) {
+    if (!event.matches) { 
+        sidebar.style.display = 'block'; 
+        show = false; 
+    } else {
+        menu.style.display = 'block'; 
+    }
+}
+
+mediaQuery.addEventListener("change", handleMediaChange);
+
+navlink.addEventListener('click', function() {
+    if (!mediaQuery.matches) { 
+        sidebar.style.display = 'none'; 
+        menu.innerHTML = `<i class="fa-solid fa-bars"></i>`; 
+        show = false; 
+    }
+});
+
+menu.addEventListener('click', function() { 
+    if (!mediaQuery.matches) { 
+        show = !show; 
+        if (show) {
+            sidebar.style.display = 'block'; 
+            menu.innerHTML = `<i class="fa-solid fa-xmark"></i>`; 
+        } else {
+            sidebar.style.display = 'none'; 
+            menu.innerHTML = `<i class="fa-solid fa-bars"></i>`; 
+        }
+    }
+});
+
+// Initial check to set the correct visibility of the menu bar
+handleMediaChange(mediaQuery);
+ 
+    // function handleclick(){
+    //     show=false
+    // }
+  </script>
+  
+
+</body>
+</html>
